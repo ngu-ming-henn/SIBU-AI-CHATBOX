@@ -1,0 +1,14 @@
+# Look and feel of the whole app (works on your laptop and on Streamlit Cloud)
+[theme]
+base = "light"
+primaryColor = "#C0392B"             # buttons, links (chilli red)
+backgroundColor = "#FFFBF5"          # page background (warm white)
+secondaryBackgroundColor = "#FFF1E0" # sidebar and boxes (light kompia)
+textColor = "#2D2A26"
+baseRadius = "large"                 # rounder buttons and boxes
+
+[client]
+toolbarMode = "minimal"   # hide Streamlit's developer menu from users
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,11 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "ignorePaths": ["food.csv", "local_words.py"],
+  "words": [
+    "Sibu", "Sarawak", "Foochow", "Hokkien", "Ollama", "OLLAMA", "ollama", "streamlit",
+    "kampua", "kompia", "makan", "sedap", "lepak", "kopi", "kopitiam", "malam", "minum",
+    "tempat", "campur", "halal", "kaki", "zao", "toh", "nguai", "siah", "uai", "png",
+    "Pedada", "Mamak", "porkfree", "minmax", "Selamat"
+  ]
+}

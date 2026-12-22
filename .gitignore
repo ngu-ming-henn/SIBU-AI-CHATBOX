@@ -1,0 +1,9 @@
+# Never upload your API key
+.streamlit/secrets.toml
+
+# Personal editor settings
+.vscode/
+
+__pycache__/
+*.pyc
+*.log
